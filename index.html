@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mediterranean Excellence | Fine Dining</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F9F7F2; color: #333; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 flex justify-between items-center px-10 py-6 text-white transition-all duration-300 bg-transparent" id="navbar">
+        <div class="text-2xl font-bold tracking-widest uppercase">Mediterranean</div>
+        <div class="hidden md:flex space-x-8 uppercase text-sm tracking-wider">
+            <a href="#about" class="hover:text-olive-200">About</a>
+            <a href="#menu" class="hover:text-olive-200">Menu</a>
+            <a href="#contact" class="hover:text-olive-200">Contact</a>
+        </div>
+        <a href="#contact" class="border border-white px-6 py-2 uppercase text-xs tracking-widest hover:bg-white hover:text-black transition">Book a Table</a>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center text-center text-white hero-bg">
+        <div class="max-w-3xl px-4">
+            <span class="uppercase tracking-[0.3em] text-sm mb-4 block">Authentic Experience</span>
+            <h1 class="text-6xl md:text-8xl mb-8">The Art of Coastal Dining</h1>
+            <p class="text-lg font-light mb-10 opacity-90">Experience the flavors of the Mediterranean through locally sourced ingredients and traditional recipes.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#menu" class="bg-white text-black px-10 py-4 uppercase text-xs tracking-widest font-bold hover:bg-gray-200 transition">View Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 md:px-20 grid md:grid-cols-2 gap-16 items-center max-w-7xl mx-auto">
+        <div>
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Interior" class="shadow-2xl">
+        </div>
+        <div>
+            <span class="text-olive-800 uppercase tracking-widest text-sm font-bold">Our Story</span>
+            <h2 class="text-4xl md:text-5xl my-6">Born from the Sea, Rooted in Tradition</h2>
+            <p class="text-gray-600 leading-relaxed mb-8 text-lg">Every dish tells a story of the sun-drenched coasts and the vibrant cultures of the Mediterranean. We believe in simplicity, quality, and the joy of sharing a meal.</p>
+            <button class="text-black border-b-2 border-black pb-1 uppercase text-xs tracking-widest font-bold hover:opacity-60 transition">Read More</button>
+        </div>
+    </section>
+
+    <section id="menu" class="bg-[#F2EFE9] py-24 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-5xl mb-16">Seasonal Menu</h2>
+            <div class="grid md:grid-cols-2 gap-x-20 gap-y-12 text-left">
+                <div class="flex justify-between border-b border-gray-300 pb-4">
+                    <div>
+                        <h3 class="text-xl">Grilled Octopus</h3>
+                        <p class="text-sm text-gray-500 italic">Lemon, oregano, extra virgin olive oil</p>
+                    </div>
+                    <span class="font-bold">$24</span>
+                </div>
+                <div class="flex justify-between border-b border-gray-300 pb-4">
+                    <div>
+                        <h3 class="text-xl">Saffron Risotto</h3>
+                        <p class="text-sm text-gray-500 italic">Wild mushrooms, parmesan crisp</p>
+                    </div>
+                    <span class="font-bold">$19</span>
+                </div>
+                <div class="flex justify-between border-b border-gray-300 pb-4">
+                    <div>
+                        <h3 class="text-xl">Herb Crusted Lamb</h3>
+                        <p class="text-sm text-gray-500 italic">Roasted root vegetables, red wine jus</p>
+                    </div>
+                    <span class="font-bold">$32</span>
+                </div>
+                <div class="flex justify-between border-b border-gray-300 pb-4">
+                    <div>
+                        <h3 class="text-xl">Mediterranean Sea Bass</h3>
+                        <p class="text-sm text-gray-500 italic">Cherry tomatoes, capers, white wine</p>
+                    </div>
+                    <span class="font-bold">$28</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-[#1a1a1a] text-white py-20 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl mb-8">Join Us at the Table</h2>
+            <p class="opacity-70 mb-10 italic">123 Coastal Way, Riviera Beach, Italy</p>
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="#" class="hover:opacity-50">Instagram</a>
+                <a href="#" class="hover:opacity-50">Facebook</a>
+                <a href="#" class="hover:opacity-50">Reservations</a>
+            </div>
+            <p class="text-[10px] uppercase tracking-widest opacity-40">© 2026 Mediterranean Template. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white', 'text-black', 'shadow-md');
+                nav.classList.remove('bg-transparent', 'text-white');
+            } else {
+                nav.classList.remove('bg-white', 'text-black', 'shadow-md');
+                nav.classList.add('bg-transparent', 'text-white');
+            }
+        });
+    </script>
+</body>
+</html>
